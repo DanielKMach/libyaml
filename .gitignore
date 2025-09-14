@@ -13,6 +13,7 @@
 *~
 .deps/
 .libs/
+.zig-cache/
 /Testing/
 /libtool
 CMakeCache.txt
@@ -43,3 +44,4 @@ stamp-h1
 /tests/test-reader
 /tests/test-version
 /dist/
+zig-out/
